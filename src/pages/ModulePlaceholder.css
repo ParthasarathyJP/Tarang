@@ -1,0 +1,30 @@
+.module-placeholder {
+  flex: 1;
+  max-width: 640px;
+  margin: 0 auto;
+  width: 100%;
+  padding: 28px 20px 40px;
+}
+
+.back-link {
+  background: none;
+  border: none;
+  color: var(--text-muted);
+  font-family: var(--font-body);
+  font-size: 0.9rem;
+  cursor: pointer;
+  padding: 0;
+  margin-bottom: 24px;
+}
+
+.module-placeholder h1 {
+  font-family: var(--font-display);
+  font-size: 1.8rem;
+  color: var(--tile-color);
+  margin: 0 0 10px;
+}
+
+.module-placeholder p {
+  color: var(--text-muted);
+  line-height: 1.5;
+}
